@@ -1,0 +1,1 @@
+Aquí van humo.json, carga.json y las capturas de la terminal de k6.
