@@ -8,11 +8,11 @@ Sitio: SauceDemo (https://www.saucedemo.com) · Navegador: Chrome [versión] · 
 
 | ID | Tipo | Título | Caso | Severidad | Prioridad | Enlace | Evidencia |
 |---|---|---|---|---|---|---|---|
-| HAL-01 | Defecto | Con problem_user todas las fichas del catálogo muestran la misma imagen | MAN-05 (variante) | Media | Media | [pegar enlace] | evidencias/HAL-01.png |
-| HAL-02 | Defecto | Con problem_user el ordenamiento por precio no cambia el orden de los productos | MAN-05 (variante) | Media | Alta | [pegar enlace] | evidencias/HAL-02.png |
-| HAL-03 | Defecto | Con problem_user el campo Last Name no conserva lo escrito y la compra no se puede completar | MAN-10 (variante) | Alta | Alta | [pegar enlace] | evidencias/HAL-03.png |
-| HAL-04 | Riesgo | El código postal acepta cualquier valor de un carácter, sin validar el formato | MAN-09 | No aplica | Media | [pegar enlace] | evidencias/HAL-04.png |
-| HAL-05 | Mejora | El carrito no permite cambiar la cantidad de un producto | MAN-07 | No aplica | Baja | [pegar enlace] | evidencias/HAL-05.png |
+| HAL-01 | Defecto | Con problem_user todas las fichas del catálogo muestran la misma imagen | MAN-05 (variante) | Media | Media | [https://github.com/Vanessa140295/proyecto-qa-saucedemo/issues/1] | evidencias/HAL-01.png |
+| HAL-02 | Defecto | Con problem_user el ordenamiento por precio no cambia el orden de los productos | MAN-05 (variante) | Media | Alta | [https://github.com/Vanessa140295/proyecto-qa-saucedemo/issues/2] | evidencias/HAL-02.png |
+| HAL-03 | Defecto | Con problem_user el campo Last Name no conserva lo escrito y la compra no se puede completar | MAN-10 (variante) | Alta | Alta | [https://github.com/Vanessa140295/proyecto-qa-saucedemo/issues/3] | evidencias/HAL-03.png |
+| HAL-04 | Riesgo | El código postal acepta cualquier valor de un carácter, sin validar el formato | MAN-09 | No aplica | Media | [https://github.com/Vanessa140295/proyecto-qa-saucedemo/issues/4] | evidencias/HAL-04.png |
+| HAL-05 | Mejora | El carrito no permite cambiar la cantidad de un producto | MAN-07 | No aplica | Baja | [https://github.com/Vanessa140295/proyecto-qa-saucedemo/issues/5] | evidencias/HAL-05.png |
 
 Etiquetas en GitHub: `bug` para defectos, `riesgo` para riesgos y `enhancement` para mejoras. Además, una etiqueta de prioridad: `prioridad: alta`, `prioridad: media` o `prioridad: baja`.
 
@@ -30,7 +30,7 @@ Etiquetas en GitHub: `bug` para defectos, `riesgo` para riesgos y `enhancement` 
 2. Revisar las imágenes de los 6 productos del catálogo.
 
 **Comportamiento observado:** todos los productos muestran la misma imagen, que no corresponde a ninguno de ellos.
-**Comportamiento esperado:** cada producto muestra su propia imagen, como ocurre con standard_user.
+**Comportamiento esperado:** cada producto muestra su propia imagen, como ocurre con standard_user.¿
 
 **Severidad: Media.** La compra se puede hacer, pero el usuario no puede reconocer visualmente lo que compra.
 **Prioridad: Media.** Afecta a todo el catálogo, pero no bloquea la compra.
