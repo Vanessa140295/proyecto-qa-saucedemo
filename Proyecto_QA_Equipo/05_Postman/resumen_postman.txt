@@ -1,0 +1,16 @@
+Resultado de la ejecución de la colección en Postman
+Fecha: 20 de diciembre de 2026, 12:59 p. m.
+Herramienta: Postman de escritorio, Collection Runner (ejecución local, 1 iteración, sin environment)
+API: http://127.0.0.1:3035 (api.cjs, recién iniciada)
+
+Resumen: 5 de 5 solicitudes aprobadas; 22 de 22 validaciones aprobadas; 0 fallidas; 0 errores.
+Duración total: 700 ms. Tiempo promedio de respuesta: 5 ms.
+
+API-01 GET /productos ............ 200 · 6 de 6 validaciones aprobadas
+API-02 POST /productos ........... 201 · 5 de 5 validaciones aprobadas
+API-03 GET /productos/{id} ....... 200 · 4 de 4 validaciones aprobadas
+API-04 PUT /productos/{id} ....... 200 · 4 de 4 validaciones aprobadas
+API-05 DELETE /productos/{id} .... 200 · 3 de 3 validaciones aprobadas
+
+Evidencia: 07_Evidencias/API-postman.png
+Nota: la exportación de resultados en JSON requiere un plan de pago de Postman, por eso se documenta con capturas y este resumen.
