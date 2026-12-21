@@ -3,7 +3,7 @@
 **Asignatura:** Pruebas de Software · ESEIT · Docente: Francisco Samacá
 **Integrante:** Tatiana Vanessa Campo Matute (trabajo individual)
 **Repositorio de GitHub:** (https://github.com/Vanessa140295/proyecto-qa-saucedemo)
-**Video de sustentación:** [pegar enlace con acceso para el docente]
+**Video de sustentación: (https://youtu.be/qulOWR_ezCs)
 
 ## Aportes
 | Integrante | Aporte |
